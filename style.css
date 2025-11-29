@@ -1,0 +1,50 @@
+
+.superior{
+    background-color:#255763;
+    color:white;
+    margin-bottom: 20px;
+}
+
+.superior h1{
+    margin-left: 50px;
+}
+
+.superior_int{
+    display:flex;
+    flex-direction: row;
+    margin-left: 50px;
+    
+}
+
+.datos{
+    display:flex;
+    flex-direction: row;
+    margin-right: 50px;
+}
+
+
+.datos_izq{
+ margin-right: 50px;
+}
+
+section{
+    font-family: 'Segoe UI';
+}
+
+
+
+fieldset{
+    margin-bottom: 20px;
+    box-shadow: 20px;
+    border-color: #255763;
+    font-family: 'Segoe UI';
+    width: 1000px;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
